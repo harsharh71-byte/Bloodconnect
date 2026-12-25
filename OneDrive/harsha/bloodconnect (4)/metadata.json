@@ -1,0 +1,6 @@
+{
+  "name": "BloodConnect",
+  "description": "Emergency blood donor coordination platform connecting verified blood donors, hospital recipients, and medical coordinators in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
